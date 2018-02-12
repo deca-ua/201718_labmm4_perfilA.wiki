@@ -3,9 +3,9 @@ Os passos aqui descritos são específicos para a configuração pensada para a 
 
 ## Configuração Git
 Para utilizar o GitHub vai ser necessário garantir que tem o Git instalado no seu computador. Para já, os alunos que estiverem a utilizar os computadores dos laboratórios do DeCA não poderão proceder deste modo e devem falar com o docente da UC.
-* Os utilizadores de MacOS e Linux já devem ter o suporte de Git instalado no computador. Verifique se já tem instalado através do seguinte comando que deve inserir no Terminal: ``git --version``
+* Os utilizadores de MacOS e Linux já devem ter o suporte de Git instalado no computador. Verifique a instalação inserindo no Terminal o seguinte comando: ``git --version``
 * Se já tiver instalado pode passar para o tópico seguinte
-* Para instalar o Git siga as instruções em https://git-scm.com
+* Caso não tenha o Git instalado, siga as instruções em https://git-scm.com
 
 ## Configuração inicial no PhpStorm
 Abrir o PhpStorm
@@ -13,7 +13,7 @@ Se tiver um projeto aberto deve ser fechado para voltar à janela inicial de cri
 Nas opções de novo projeto escolha a opção "Check out from Version Control"->"GitHub"
 Configurar o acesso ao GitHub de acordo com as instruções. 
 * Deve escolher a opção de autenticação por "password" e criar uma conta no GitHub
-* Na janela de "Clone Repository" introduza o URL https://github.com/deca-ua/201617_labmm4
+* Na janela de "Clone Repository" introduza o URL https://github.com/deca-ua/201718_labmm4_perfilA
 * Escolha a pasta local no seu computador em "Parent Directory" e mantenha o valor por defeito para o "Directory Name"
 
 ## Verificação de ficheiros
