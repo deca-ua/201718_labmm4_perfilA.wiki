@@ -8,19 +8,20 @@ Para utilizar o GitHub vai ser necessário garantir que tem o Git instalado no s
 * Caso não tenha o Git instalado, siga as instruções em https://git-scm.com
 
 ## Configuração inicial no PhpStorm
-Abrir o PhpStorm
-Se tiver um projeto aberto deve ser fechado para voltar à janela inicial de criação de um novo projeto.
+Abrir o PhpStorm.
+Se tiver um projeto aberto é recomendado fechá-lo para voltar à janela inicial de criação de um projeto.
 Nas opções de novo projeto escolha a opção "Check out from Version Control"->"GitHub"
 Configurar o acesso ao GitHub de acordo com as instruções. 
-* Deve escolher a opção de autenticação por "password" e criar uma conta no GitHub
+* Deve escolher a opção de **autenticação por "password"** e **criar uma conta no GitHub** para inserir na janela apresentada pelo PhpStorm
 * Na janela de "Clone Repository" introduza o URL https://github.com/deca-ua/201718_labmm4_perfilA
 * Escolha a pasta local no seu computador em "Parent Directory" e mantenha o valor por defeito para o "Directory Name"
+* Termine o processo escolhendo a opção "Clone"
 
 ## Verificação de ficheiros
-* Na sua pasta local, visível através do PhPStorm, deve ter uma estrutura de duas pastas "originais" e "trabalho"
+* Na sua pasta local, também visível através do PhPStorm, deve ter uma estrutura de duas pastas: "originais" e "trabalho"
 * Na pasta "originais" vai encontrar os ficheiros fornecidos pelos docentes e não deve alterar esses ficheiros nem trabalhar diretamente sobre eles
 * Na pasta "trabalho" vai encontrar uma pasta "web" que deve conter todos os ficheiros onde vai trabalhar e irá enviar para o servidor Web da UC
 
 ## Se está na primeira aula prática da UC
 * Abra o pdf que se encontra na pasta "originais/p_01_git_ftp"
-* Siga as instruções do primeiro exercício prático da UC
+* Siga as instruções do primeiro exercício prático da UC e bom trabalho!
